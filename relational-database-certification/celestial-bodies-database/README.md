@@ -10,8 +10,8 @@ PostgreSQL database built for the freeCodeCamp Relational Database Certification
 - asteroid
 
 ## Relationships
-galaxy -> star
-star -> planet
+galaxy -> star,
+star -> planet,
 planet -> moon
 
 ## Run
